@@ -7,8 +7,6 @@
 
 - 👯 I’m looking to collaborate on research projects / mentoring oppertunity / community driven educational acitvities in the domain of **Applied Machine Learning**
 
-- 📝 I sometimes write articles on [skinan.medium.com](skinan.medium.com)
-
 - 💬 Ask me about **Machine Learning Research**
 
 - 📫 How to reach me **sakib.khaninan@gmail.com**
